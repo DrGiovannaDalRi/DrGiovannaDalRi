@@ -11,7 +11,7 @@ My biggest project was the BCI system I entirely built for my thesis, from EEG d
 I work easily with machine learning and deep learning models. 
 
 ### How to reach me
-Contact me on my email: giovanna.dalri.doctor@proton.me
+Contact me on Linkedin: www.linkedin.com/in/giovanna-dal-rì-0a519929b
 
 <!--
 **DrGiovannaDalRi/DrGiovannaDalRi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
