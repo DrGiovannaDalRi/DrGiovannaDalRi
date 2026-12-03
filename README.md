@@ -1,6 +1,6 @@
 ## Dr. Giovanna Dal Rì | Medical Doctor & Biomedical Engineer
 
-I am a Medical Doctor and Biomedical Engineer, graduated from MedTec (Medicine and Biomedical Engineering) at Humanitas University and Politecnico di Milano. 
+I am a Medical Doctor and Biomedical Engineer who graduated from MedTec (Medicine and Biomedical Engineering) at Humanitas University and Politecnico di Milano. 
 I work at the intersection of neurosurgery and neuroengineering.
 
 My current focus is neurosurgery and neuroscience research, BCI development, EEG signal processing, and neurostimulation.
