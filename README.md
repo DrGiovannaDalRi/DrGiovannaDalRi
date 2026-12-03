@@ -1,29 +1,15 @@
 ## Dr. Giovanna Dal Rì | Medical Doctor & Biomedical Engineer
 
-I am a Medical Doctor and Biomedical Engineer, graduated in MedTec, from Humanitas University and Politecnico di Milano. 
+I am a Medical Doctor and Biomedical Engineer, graduated in MedTec (Medicine and Biomedical Engineering) at Humanitas University and Politecnico di Milano. 
+I work at the intersection between neurosurgery and neuroengineering.
 
-I work at the intersection between neurosurgery and neuroengineering, while bringing new innovations in the neuroscience field.
+My current focus is neurosurgery and neuroscience  research, BCI development, EEG signal processing, and neurostimulation. I am also starting to work on robotics.
 
-My current focus is on neuroscience and neurosurgery research, BCI systems building, EEG signal processing, neuroengineering, and neurostimulation.
-
-My biggest project was the BCI system I entirely built for my thesis, from EEG data recording to actuator building. It can be found on my profile. 
-
-I work easily with machine learning and deep learning models. 
+### Projects
+**[Brain-Computer Interface – Thesis](https://github.com/DrGiovannaDalRi/Brain-Computer-Interface---Thesis)**: an end-to-end motor-imagery BCI that I built entirely for my thesis, from EEG recording (OpenBCI) and signal processing to machine-learning decoding and an exergame actuator, validated in real time.
+- **[Signal Processing for Stroke EEG](https://github.com/DrGiovannaDalRi/Signal-Processing-for-Stroke-EEG)**: a reproducible preprocessing pipeline for motor imagery EEG from acute stroke patients (Liu et al., 2024), producing ML/DL-ready epochs.
+- **[Automatic Bibliometric Study](https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study)**: an automated pipeline to study gender gaps in neurosurgery authorship, from PubMed retrieval to statistical analysis.
 
 ### How to reach me
-Contact me on Linkedin: www.linkedin.com/in/giovanna-dal-rì-0a519929b
-
-<!--
-**DrGiovannaDalRi/DrGiovannaDalRi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: [linkedin.com/in/giovanna-dal-rì-0a519929b](https://www.linkedin.com/in/giovanna-dal-r%C3%AC-0a519929b)
+- ORCID: [0000-0001-8557-7869](https://orcid.org/0000-0001-8557-7869)
