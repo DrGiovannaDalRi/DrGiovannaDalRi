@@ -11,5 +11,5 @@ My current focus is neurosurgery and neuroscience research, BCI development, EEG
 - **[Automatic Bibliometric Study](https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study)**: an automated pipeline to study gender gaps in neurosurgery authorship, from PubMed retrieval to statistical analysis.
 
 ### How to reach me
-- LinkedIn: [linkedin.com/in/giovanna-dal-rì-0a519929b](https://www.linkedin.com/in/giovanna-dal-r%C3%AC-0a519929b)
+- LinkedIn: [www.linkedin.com/in/giovanna-dal-ri](https://www.linkedin.com/in/giovanna-dal-ri)
 - ORCID: [0000-0001-8557-7869](https://orcid.org/0000-0001-8557-7869)
